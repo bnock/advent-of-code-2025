@@ -1,0 +1,6 @@
+{
+    "name": "bnock/advent-of-code-2025",
+    "require": {
+        "php": "^8.5"
+    }
+}
